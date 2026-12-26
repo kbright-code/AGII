@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+statsmodels
+semopy
+factor_analyzer   # needs the compatibility shim already inside 02_psychometrics.py with scikit-learn >= 1.6
